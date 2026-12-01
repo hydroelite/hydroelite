@@ -1,0 +1,142 @@
+{
+ "australia_grupo": [
+  {
+   "file": "australia_grupo-480.webp",
+   "w": 480,
+   "h": 214
+  },
+  {
+   "file": "australia_grupo-800.webp",
+   "w": 800,
+   "h": 357
+  },
+  {
+   "file": "australia_grupo-1200.webp",
+   "w": 1200,
+   "h": 536
+  }
+ ],
+ "goldcoast_pool": [
+  {
+   "file": "goldcoast_pool-480.webp",
+   "w": 480,
+   "h": 215
+  },
+  {
+   "file": "goldcoast_pool-800.webp",
+   "w": 800,
+   "h": 358
+  },
+  {
+   "file": "goldcoast_pool-1200.webp",
+   "w": 1200,
+   "h": 537
+  },
+  {
+   "file": "goldcoast_pool-1600.webp",
+   "w": 1600,
+   "h": 716
+  }
+ ],
+ "biomec": [
+  {
+   "file": "biomec-480.webp",
+   "w": 480,
+   "h": 790
+  },
+  {
+   "file": "biomec-676.webp",
+   "w": 676,
+   "h": 1113
+  }
+ ],
+ "clinic_explicacion": [
+  {
+   "file": "clinic_explicacion-480.webp",
+   "w": 480,
+   "h": 640
+  },
+  {
+   "file": "clinic_explicacion-800.webp",
+   "w": 800,
+   "h": 1066
+  }
+ ],
+ "clinic_simone": [
+  {
+   "file": "clinic_simone-480.webp",
+   "w": 480,
+   "h": 640
+  },
+  {
+   "file": "clinic_simone-800.webp",
+   "w": 800,
+   "h": 1066
+  }
+ ],
+ "sergio": [
+  {
+   "file": "sergio-480.webp",
+   "w": 480,
+   "h": 480
+  },
+  {
+   "file": "sergio-800.webp",
+   "w": 800,
+   "h": 800
+  }
+ ],
+ "tenerife": [
+  {
+   "file": "tenerife-480.webp",
+   "w": 480,
+   "h": 640
+  },
+  {
+   "file": "tenerife-800.webp",
+   "w": 800,
+   "h": 1067
+  }
+ ],
+ "reto_llegada": [
+  {
+   "file": "reto_llegada-480.webp",
+   "w": 480,
+   "h": 853
+  },
+  {
+   "file": "reto_llegada-679.webp",
+   "w": 679,
+   "h": 1207
+  }
+ ],
+ "clinic_grupo": [
+  {
+   "file": "clinic_grupo-480.webp",
+   "w": 480,
+   "h": 360
+  },
+  {
+   "file": "clinic_grupo-800.webp",
+   "w": 800,
+   "h": 600
+  },
+  {
+   "file": "clinic_grupo-1200.webp",
+   "w": 1200,
+   "h": 900
+  }
+ ],
+ "reto_con_alberto": [
+  {
+   "file": "reto_con_alberto-480.webp",
+   "w": 480,
+   "h": 640
+  },
+  {
+   "file": "reto_con_alberto-800.webp",
+   "w": 800,
+   "h": 1066
+  }
+ ]
+}

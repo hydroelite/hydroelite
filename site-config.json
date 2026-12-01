@@ -1,0 +1,287 @@
+{
+  "_LEEME": "Configuración central de la web. Edita aquí enlaces de formularios, precios publicados, convocatorias, histórico y testimonios y luego ejecuta: python3 build.py (ver README.md). Si una URL de formulario está vacía (\"\"), el botón correspondiente se sustituye automáticamente por el contacto general: nunca queda un enlace roto.",
+  "dominio": "https://hydroelite.coach",
+  "email": "hydroelite.es@gmail.com",
+  "redes": {
+    "instagram_sergio": "https://www.instagram.com/coachsergiordonez/",
+    "instagram_hydroelite": "https://www.instagram.com/hydroelite_es/",
+    "youtube": "https://www.youtube.com/@coachsergiordonez"
+  },
+  "formularios": {
+    "_nota": "url vacía = no existe todavía. si_falta: 'general' (el botón lleva al contacto general) u 'ocultar' (se muestra un aviso en lugar del botón).",
+    "general": {
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSesxnLVkb-YdPcBTXJpyCVTngfMG-rwtgU6zSA1Izod4POlUQ/viewform?usp=header",
+      "si_falta": "general"
+    },
+    "entrenamiento": {
+      "url": "",
+      "si_falta": "general"
+    },
+    "biomecanica": {
+      "url": "",
+      "si_falta": "general"
+    },
+    "clubes": {
+      "url": "",
+      "si_falta": "general"
+    },
+    "campus": {
+      "url": "",
+      "si_falta": "general"
+    },
+    "entidades": {
+      "url": "",
+      "si_falta": "general"
+    },
+    "patrocinios": {
+      "url": "",
+      "si_falta": "general"
+    },
+    "comunidad": {
+      "url": "",
+      "si_falta": "ocultar"
+    }
+  },
+  "precios": {
+    "_nota": "publicar=false oculta el precio y deja el texto genérico. Un precio a consumidores en España debe indicar si incluye IVA.",
+    "biomecanica_crol": {
+      "publicar": true,
+      "importe": "200 €"
+    }
+  },
+  "dossier": {
+    "_nota": "Solo cuando exista un PDF aprobado y actualizado. Vacío = no se muestra ningún enlace.",
+    "url": ""
+  },
+  "cifras": [],
+  "_cifras_formato": "Ejemplo (NO activar sin confirmar la fuente): { \"valor\": {\"es\":\"…\",\"en\":\"…\"}, \"etiqueta\": {\"es\":\"…\",\"en\":\"…\"} }",
+  "convocatorias": [],
+  "_convocatorias_formato": "Una por edición abierta. Campos (todos {es,en}): titulo, fechas, lugar, edades, plazas, incluye, precio, condiciones; y enlace_solicitud (URL). tipo: campus | clinic. Mientras la lista esté vacía, la web muestra 'Próximas ediciones en preparación'.",
+  "historico": [
+    {
+      "id": "campus-loredo-2026",
+      "tipo": "campus",
+      "fecha": {
+        "es": "26 jun – 1 jul 2026",
+        "en": "26 Jun – 1 Jul 2026"
+      },
+      "titulo": {
+        "es": "Campus de Tecnificación HydroElite · 4.ª edición",
+        "en": "HydroElite Technical Camp · 4th edition"
+      },
+      "lugar": {
+        "es": "Loredo, Cantabria",
+        "en": "Loredo, Cantabria"
+      },
+      "enlace": ""
+    },
+    {
+      "id": "clinic-salidas-virajes-2026",
+      "tipo": "clinic",
+      "fecha": {
+        "es": "2 may 2026",
+        "en": "2 May 2026"
+      },
+      "titulo": {
+        "es": "Clinic de salidas y virajes, con Simone Locchi",
+        "en": "Starts and turns clinic, with Simone Locchi"
+      },
+      "lugar": {
+        "es": "Piscina La Cross, Maliaño (Cantabria) · organizado por HydroElite",
+        "en": "La Cross pool, Maliaño (Cantabria) · organised by HydroElite"
+      },
+      "enlace": "/blog/clinic-salidas-virajes.html"
+    },
+    {
+      "id": "swimcamp-sierra-nevada-2026",
+      "tipo": "participacion",
+      "fecha": {
+        "es": "29 mar – 1 abr 2026",
+        "en": "29 Mar – 1 Apr 2026"
+      },
+      "titulo": {
+        "es": "Swim Camp ProMotion RFEN",
+        "en": "Swim Camp ProMotion RFEN"
+      },
+      "lugar": {
+        "es": "Sierra Nevada",
+        "en": "Sierra Nevada"
+      },
+      "enlace": ""
+    },
+    {
+      "id": "swimcamp-buitrago-2025",
+      "tipo": "participacion",
+      "fecha": {
+        "es": "dic 2025",
+        "en": "Dec 2025"
+      },
+      "titulo": {
+        "es": "Swim Camp ProMotion RFEN",
+        "en": "Swim Camp ProMotion RFEN"
+      },
+      "lugar": {
+        "es": "Buitrago del Lozoya (Madrid)",
+        "en": "Buitrago del Lozoya (Madrid)"
+      },
+      "enlace": ""
+    },
+    {
+      "id": "campus-cudeyo-2025",
+      "tipo": "campus",
+      "fecha": {
+        "es": "30 jun – 18 jul 2025",
+        "en": "30 Jun – 18 Jul 2025"
+      },
+      "titulo": {
+        "es": "Campus de Tecnificación HydroElite · 3.ª edición",
+        "en": "HydroElite Technical Camp · 3rd edition"
+      },
+      "lugar": {
+        "es": "Club Natación Medio Cudeyo, Cantabria",
+        "en": "Club Natación Medio Cudeyo, Cantabria"
+      },
+      "enlace": ""
+    },
+    {
+      "id": "reto-cantabria-2025",
+      "tipo": "reto",
+      "fecha": {
+        "es": "21 abr 2025",
+        "en": "21 Apr 2025"
+      },
+      "titulo": {
+        "es": "Reto Cantabria · etapa de la Vuelta a España Nadando, con Alberto Lorente",
+        "en": "Cantabria Challenge · a stage of Alberto Lorente’s swim around Spain"
+      },
+      "lugar": {
+        "es": "De Castro Urdiales a Islares (Cantabria)",
+        "en": "Castro Urdiales to Islares (Cantabria)"
+      },
+      "enlace": "/blog/reto-cantabria.html"
+    }
+  ],
+  "testimonios": [
+    {
+      "id": "roberto",
+      "mostrar": true,
+      "paginas": [
+        "entrenamiento"
+      ],
+      "nombre": "Roberto Casado",
+      "rol": {
+        "es": "Natación · Salud y ocio",
+        "en": "Swimming · Health and leisure"
+      },
+      "texto": {
+        "es": "Estoy encantado con Sergio. Se adapta a mi nivel sin problema, es serio y profesional y hace entrenos muy amenos.",
+        "en": "I’m delighted with Sergio. He adapts to my level without any trouble, he’s serious and professional, and his sessions are really enjoyable."
+      }
+    },
+    {
+      "id": "isabel",
+      "mostrar": true,
+      "paginas": [
+        "inicio",
+        "entrenamiento"
+      ],
+      "nombre": "Isabel Moreno",
+      "rol": {
+        "es": "Natación · Oposiciones de bombero",
+        "en": "Swimming · Firefighter entrance exams"
+      },
+      "texto": {
+        "es": "Empecé con Sergio porque no sabía cómo superar mis pruebas físicas de bombero y acabé superando el 10 sobradamente. ¡Super contenta!",
+        "en": "I started with Sergio because I didn’t know how to pass my firefighter physical tests, and I ended up beating the 10 comfortably. Super happy!"
+      }
+    },
+    {
+      "id": "javier",
+      "mostrar": true,
+      "paginas": [
+        "entrenamiento"
+      ],
+      "nombre": "Javier Ruiz",
+      "rol": {
+        "es": "Natación · Competición y rendimiento",
+        "en": "Swimming · Competition and performance"
+      },
+      "texto": {
+        "es": "He nadado toda la vida pero sentía que estaba estancado. Con Sergio aprendí a entrenar de manera más inteligente y empecé a disfrutar del proceso mientras mejoraba mis marcas.",
+        "en": "I’ve swum all my life but felt stuck. With Sergio I learned to train more intelligently and started enjoying the process while improving my times."
+      }
+    },
+    {
+      "id": "julian",
+      "mostrar": true,
+      "paginas": [
+        "campus"
+      ],
+      "nombre": "Julián Herrera",
+      "rol": {
+        "es": "Campus · Padre de un nadador joven federado",
+        "en": "Camp · Parent of a young competitive swimmer"
+      },
+      "texto": {
+        "es": "Apunté a mi hijo a uno de sus campus y salió contentísimo. Dice que quiere repetir porque ha aprendido mucho y ha mejorado.",
+        "en": "I signed my son up for one of his camps and he came out delighted. He says he wants to go again because he learned a lot and improved."
+      }
+    },
+    {
+      "id": "ana",
+      "mostrar": true,
+      "paginas": [
+        "inicio",
+        "entrenamiento"
+      ],
+      "nombre": "Ana García",
+      "rol": {
+        "es": "Aguas abiertas · Primera travesía",
+        "en": "Open water · First crossing"
+      },
+      "texto": {
+        "es": "Tenía pánico al agua en mar abierto desde siempre. Con Sergio trabajamos la técnica y la cabeza a la vez. Seis meses después completé mi primera travesía en la Bahía de Santander. No me lo creo todavía.",
+        "en": "I’d always been terrified of open water. With Sergio we worked on technique and mindset at the same time. Six months later I completed my first crossing in Santander Bay. I still can’t believe it."
+      }
+    },
+    {
+      "id": "carlos",
+      "mostrar": true,
+      "paginas": [
+        "inicio",
+        "biomecanica"
+      ],
+      "nombre": "Carlos Mendoza",
+      "rol": {
+        "es": "Análisis biomecánico · Nadador amateur",
+        "en": "Stroke analysis · Amateur swimmer"
+      },
+      "texto": {
+        "es": "Me hice el análisis biomecánico sin expectativas muy altas y salí alucinado. En una sesión Sergio consiguió identificar tres errores que llevaba años arrastrando sin saberlo. Lo que más me sorprendió fue la claridad con la que lo explicó y el plan de corrección que me dio.",
+        "en": "I did the stroke analysis without very high expectations and came out amazed. In one session Sergio identified three mistakes I’d been carrying for years without knowing. What surprised me most was how clearly he explained it and the correction plan he gave me."
+      }
+    },
+    {
+      "id": "marcos",
+      "mostrar": false,
+      "paginas": [
+        "entrenamiento"
+      ],
+      "nombre": "Marcos Fernández",
+      "_nota": "OCULTO a propósito: dice 'la comunicación es constante', que choca con la política de no prometer disponibilidad. Actívalo solo si lo decides tú.",
+      "rol": {
+        "es": "Entrenamiento online · Competición máster",
+        "en": "Online coaching · Masters competition"
+      },
+      "texto": {
+        "es": "Llevo una temporada entrenando con Sergio de forma online. La comunicación es constante, los planes están muy bien estructurados y nota que se preocupa de verdad por tu progreso. He mejorado mis marcas en todas mis pruebas objetivo y por fin entiendo por qué hago cada entrenamiento.",
+        "en": "I’ve been training online with Sergio for a season. Communication is constant, the plans are very well structured and you can tell he genuinely cares about your progress. I’ve improved my times in all my target events and I finally understand why I do each session."
+      }
+    }
+  ],
+  "archivo_privado": {
+    "_nota": "Enlaces del campus Loredo 2026, ya celebrado. No se muestran en la web; se conservan por si hacen falta.",
+    "loredo_2026_inscripcion": "https://docs.google.com/forms/d/e/1FAIpQLSdmOAsWjTGGyXeOjMP5h1t_NqKv2VyUnYnswqtzK-mk8Tia3g/viewform?usp=header",
+    "loredo_2026_dossier": "https://drive.google.com/file/d/1PRuzvv1ISl4Z2r_rznKhsLFOnMGmQiH1/view?usp=drive_link"
+  }
+}

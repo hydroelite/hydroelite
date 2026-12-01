@@ -1,39 +1,182 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://hydroelite.coach/</loc>
-    <lastmod>2026-05-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hydroelite.coach/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hydroelite.coach/es/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hydroelite.coach/en/"/>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://hydroelite.coach/es/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hydroelite.coach/es/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hydroelite.coach/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hydroelite.coach/"/>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
-
+  <url>
+    <loc>https://hydroelite.coach/en/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hydroelite.coach/es/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hydroelite.coach/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hydroelite.coach/"/>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://hydroelite.coach/es/entrenamiento/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hydroelite.coach/es/entrenamiento/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hydroelite.coach/en/coaching/"/>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://hydroelite.coach/en/coaching/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hydroelite.coach/es/entrenamiento/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hydroelite.coach/en/coaching/"/>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://hydroelite.coach/es/biomecanica/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hydroelite.coach/es/biomecanica/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hydroelite.coach/en/swim-analysis/"/>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://hydroelite.coach/en/swim-analysis/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hydroelite.coach/es/biomecanica/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hydroelite.coach/en/swim-analysis/"/>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://hydroelite.coach/es/campus-clinics/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hydroelite.coach/es/campus-clinics/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hydroelite.coach/en/camps-clinics/"/>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://hydroelite.coach/en/camps-clinics/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hydroelite.coach/es/campus-clinics/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hydroelite.coach/en/camps-clinics/"/>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://hydroelite.coach/es/eventos/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hydroelite.coach/es/eventos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hydroelite.coach/en/events/"/>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://hydroelite.coach/en/events/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hydroelite.coach/es/eventos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hydroelite.coach/en/events/"/>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://hydroelite.coach/es/comunidad/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hydroelite.coach/es/comunidad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hydroelite.coach/en/community/"/>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://hydroelite.coach/en/community/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hydroelite.coach/es/comunidad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hydroelite.coach/en/community/"/>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://hydroelite.coach/es/sobre-hydroelite/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hydroelite.coach/es/sobre-hydroelite/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hydroelite.coach/en/about-hydroelite/"/>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://hydroelite.coach/en/about-hydroelite/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hydroelite.coach/es/sobre-hydroelite/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hydroelite.coach/en/about-hydroelite/"/>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://hydroelite.coach/es/colabora/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hydroelite.coach/es/colabora/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hydroelite.coach/en/partner/"/>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://hydroelite.coach/en/partner/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hydroelite.coach/es/colabora/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hydroelite.coach/en/partner/"/>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://hydroelite.coach/es/contacto/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hydroelite.coach/es/contacto/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hydroelite.coach/en/contact/"/>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://hydroelite.coach/en/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hydroelite.coach/es/contacto/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hydroelite.coach/en/contact/"/>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
   <url>
     <loc>https://hydroelite.coach/blog/index.html</loc>
     <lastmod>2026-05-08</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.7</priority>
   </url>
-
   <url>
     <loc>https://hydroelite.coach/blog/clinic-salidas-virajes.html</loc>
     <lastmod>2026-05-08</lastmod>
     <changefreq>never</changefreq>
     <priority>0.7</priority>
   </url>
-
   <url>
     <loc>https://hydroelite.coach/blog/reto-cantabria.html</loc>
     <lastmod>2026-05-08</lastmod>
     <changefreq>never</changefreq>
     <priority>0.7</priority>
   </url>
-
   <url>
     <loc>https://hydroelite.coach/blog/australia-gold-coast.html</loc>
     <lastmod>2026-05-08</lastmod>
     <changefreq>never</changefreq>
     <priority>0.7</priority>
   </url>
-
 </urlset>

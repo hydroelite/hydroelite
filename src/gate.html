@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HydroElite · Natación · Swimming coaching, analysis and camps</title>
+<meta name="description" content="Entrenamiento personalizado, análisis biomecánico y campus de natación en España. / Personalised swim coaching, stroke analysis and camps in Spain.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="{{DOMAIN}}/">
+<link rel="alternate" hreflang="es" href="{{DOMAIN}}/es/">
+<link rel="alternate" hreflang="en" href="{{DOMAIN}}/en/">
+<link rel="alternate" hreflang="x-default" href="{{DOMAIN}}/">
+<meta name="theme-color" content="#050d1a">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HydroElite">
+<meta property="og:title" content="HydroElite · Nunca nadarás solo">
+<meta property="og:description" content="Entrenamiento personalizado, análisis biomecánico y campus de natación. / Personalised swim coaching, stroke analysis and camps.">
+<meta property="og:url" content="{{DOMAIN}}/">
+<meta property="og:image" content="{{DOMAIN}}/imgs/australia_grupo.jpg">
+<meta property="og:locale" content="es_ES">
+<meta property="og:locale:alternate" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="google-site-verification" content="9i71a4Nbe2F6g8QYEuKd-n2JrgRdClpXGocg2_h7izk">
+<link rel="icon" href="/imgs/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/imgs/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/imgs/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/imgs/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/css/fonts.css">
+<link rel="stylesheet" href="/assets/css/site.css">
+<script type="application/ld+json">
+{{SCHEMA}}
+</script>
+<script>
+/* Puerta de idioma. Prioridad: 1) idioma elegido a mano antes (almacenamiento local), 2) idiomas del navegador, 3) español.
+   Solo actúa en "/", nunca en /es/ ni /en/ (así los enlaces compartidos no se alteran). No usa IP, geolocalización ni cookies.
+   No actúa con rastreadores conocidos, para que esta página siga siendo indexable. Los dos enlaces de abajo funcionan sin JavaScript. */
+(function () {
+  try {
+    if (/bot|crawl|spider|slurp|lighthouse|pagespeed/i.test(navigator.userAgent || '')) return;
+    var l = null;
+    try { l = localStorage.getItem('he-lang'); } catch (e) {}
+    if (l !== 'es' && l !== 'en') {
+      var ls = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || 'es'];
+      l = 'es';
+      for (var i = 0; i < ls.length; i++) { var c = String(ls[i]).toLowerCase().slice(0, 2); if (c === 'es' || c === 'en') { l = c; break; } }
+    }
+    /* Enlaces antiguos de la web de una sola página (/#contacto, /#eventos…) */
+    var old = { es: { '#sobre-mi': 'sobre-hydroelite/', '#eventos': 'eventos/', '#contacto': 'contacto/', '#servicios': '#soluciones' },
+                en: { '#sobre-mi': 'about-hydroelite/', '#eventos': 'events/', '#contacto': 'contact/', '#servicios': '#soluciones' } };
+    var t = old[l][location.hash] || '';
+    location.replace('/' + l + '/' + t);
+  } catch (e) {}
+})();
+</script>
+</head>
+<body>
+<main class="gate" id="main">
+<div>
+<img src="/imgs/logo_he.png" alt="" width="84" height="64">
+<h1>HydroElite</h1>
+<p class="lema">Nunca nadarás solo</p>
+<hr class="rope" aria-hidden="true">
+<p><span lang="es">Entrenamiento personalizado, análisis biomecánico y campus de natación.</span><br>
+<span lang="en">Personalised swim coaching, stroke analysis and camps.</span></p>
+<div class="btns">
+<a class="btn" href="/es/" hreflang="es" lang="es" data-lang="es">Entrar en español</a>
+<a class="btn btn--ghost" href="/en/" hreflang="en" lang="en" data-lang="en">Enter in English</a>
+</div>
+<p><small><a href="/aviso-legal.html" lang="es">Aviso legal</a> · <a href="/privacidad.html" lang="es">Política de privacidad</a></small></p>
+</div>
+</main>
+<script src="/assets/js/site.js" defer></script>
+</body>
+</html>

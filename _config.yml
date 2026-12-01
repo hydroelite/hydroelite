@@ -1,0 +1,10 @@
+# GitHub Pages (Jekyll): estos archivos son de trabajo y no se publican en la web.
+exclude:
+  - build.py
+  - build-state.json
+  - site-config.json
+  - src
+  - tools
+  - README.md
+  - CHANGELOG.md
+  - node_modules
