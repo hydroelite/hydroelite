@@ -32,7 +32,7 @@ PAGES = {
     "colabora":      {"es": "colabora",         "en": "partner"},
     "contacto":      {"es": "contacto",         "en": "contact"},
 }
-NAV = ["entrenamiento", "biomecanica", "campus", "eventos", "comunidad", "about", "colabora"]
+NAV = ["entrenamiento", "biomecanica", "campus", "about"]
 BLOG = {  # artículos existentes (URLs que NO cambian) → foto de la tarjeta
     "clinic-salidas-virajes": ("clinic_simone", "Simone Locchi explicando una salida desde el poyete durante el clinic"),
     "reto-cantabria": ("reto_llegada", "Llegada a Islares durante el Reto Cantabria, con gente apoyando en la orilla"),
@@ -251,7 +251,7 @@ def head(lang, key, meta, canonical_path, alternates, noindex=False, schema_json
 <link rel="icon" type="image/png" sizes="32x32" href="/imgs/favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="/imgs/favicon-16x16.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/imgs/apple-touch-icon.png">
-<link rel="preload" href="/assets/fonts/bebas-neue-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/cormorant-garamond-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/fonts.css">
 <link rel="stylesheet" href="/assets/css/site.css">
